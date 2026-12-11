@@ -1,0 +1,12 @@
+{
+  "name": "cwm-inventory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node local.mjs",
+    "test": "node --test inventory.test.mjs backup.test.mjs",
+    "backup:setup": "node backup.mjs setup",
+    "backup": "node backup.mjs"
+  }
+}

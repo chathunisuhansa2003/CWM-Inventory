@@ -1,0 +1,6 @@
+dist/
+*.sqlite
+backup-settings.local.json
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
